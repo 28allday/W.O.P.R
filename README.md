@@ -49,3 +49,7 @@ Once installed:
 
 ---
 
+![Resolution selection](./Resolution%20selection.png)
+![Previous settings prompt](./Previous%20settings%20prompt.png)
+![MangoHud overlay](./MangoHud%20overlay%20selection.png)
+![Launch summary](./Launch%20summary.png)
